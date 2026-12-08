@@ -9,7 +9,7 @@
 #define WIFI_PASSWORD   "YOUR_WIFI_PASSWORD"
 
 // Pin assignments
-// ---------------------------------------------------------------------------
+
 #define VOLTAGE_PIN         34      // ADC1 channel  (GPIO 34)
 #define CURRENT_PIN         35      // ADC1 channel  (GPIO 35)
 #define OLED_RESET_PIN      -1      // -1 = share reset with ESP32 EN pin
