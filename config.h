@@ -3,13 +3,11 @@
 //  config.h  --  User-configurable settings
 //  Edit this file to match your hardware and network.
 
-// 
 // WiFi
-// 
+
 #define WIFI_SSID       "YOUR_WIFI_SSID"
 #define WIFI_PASSWORD   "YOUR_WIFI_PASSWORD"
 
-// ---------------------------------------------------------------------------
 // Pin assignments
 // ---------------------------------------------------------------------------
 #define VOLTAGE_PIN         34      // ADC1 channel  (GPIO 34)
