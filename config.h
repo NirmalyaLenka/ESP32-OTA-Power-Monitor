@@ -2,7 +2,6 @@
 
 //  config.h  --  User-configurable settings
 //  Edit this file to match your hardware and network.
-// ===========================================================================
 
 // 
 // WiFi
